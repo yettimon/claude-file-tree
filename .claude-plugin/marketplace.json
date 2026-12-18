@@ -1,0 +1,5 @@
+{
+  "name": "claude-file-tree",
+  "owner": { "name": "yettimon" },
+  "plugins": [{ "name": "file-tree", "source": "./" }]
+}
